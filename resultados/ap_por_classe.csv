@@ -1,0 +1,13 @@
+modelo,conjunto,classe,AP50
+yolov5nu,teste,Bio,0.919
+yolov5nu,teste,Trash,0.965
+yolov5nu,fotos próprias,Trash,0.111
+yolov8n,teste,Bio,0.921
+yolov8n,teste,Trash,0.955
+yolov8n,fotos próprias,Trash,0.342
+yolo11n,teste,Bio,0.921
+yolo11n,teste,Trash,0.964
+yolo11n,fotos próprias,Trash,0.138
+yolo12n,teste,Bio,0.915
+yolo12n,teste,Trash,0.958
+yolo12n,fotos próprias,Trash,0.105

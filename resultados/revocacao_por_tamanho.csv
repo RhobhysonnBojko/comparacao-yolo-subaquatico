@@ -1,0 +1,4 @@
+tamanho,yolo11n,yolo12n,yolov5nu,yolov8n,n_objetos
+grande,0.972,0.958,0.961,0.952,357
+médio,0.761,0.732,0.732,0.746,71
+pequeno,0.0,0.0,0.0,0.0,1
