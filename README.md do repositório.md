@@ -1,6 +1,6 @@
 # Comparação de versões YOLO na detecção de lixo subaquático
 
-Trabalho final · Tópicos em Processamento de Imagens · PPGInf/UFPR · 2026
+Trabalho final · CI1026 Visão Computacional e Percepção · 
 Autor: **Rhobhysonn Rhulyann Bojko**
 
 Comparação de quatro versões do YOLO na escala *nano* (YOLOv5n, YOLOv8n, YOLO11n e YOLO12n), isolando a versão do detector como única variável. Os modelos foram avaliados no teste de um dataset público e em fotos próprias, feitas em água limpa e turva.
@@ -23,7 +23,7 @@ Comparação de quatro versões do YOLO na escala *nano* (YOLOv5n, YOLOv8n, YOLO
 ```
 ├── notebook/      comparacao_yolo_subaquatico_v3.ipynb (Google Colab)
 ├── resultados/    tabelas (.csv), gráficos (.png) e ambiente.txt
-├── dados_proprios/ 74 fotos anotadas (formato YOLOv8): 39 água limpa, 35 turva
+├── dados_proprios/ minhas_fotos.zip (74 fotos anotadas, YOLOv8: 39 limpa, 35 turva) + foto da montagem
 ├── pesos/         best.pt de cada modelo
 └── docs/          relatório (PDF) e slides
 ```
